@@ -9,7 +9,7 @@ Effective date: 2026-11-28
 
 ## Program
 
-**Program name:** Jake Gough Family Assistant
+**Program name:** Gough Family Assistant
 
 This is a personal, non-commercial SMS service run by Jake Gough. It sends text messages only to members of his household (spouse and children). Messages cover:
 

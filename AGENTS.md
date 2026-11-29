@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repo holds a small GitHub Pages (Jekyll) site, served from `docs/`. It supports a Twilio A2P 10DLC Sole Proprietor campaign registration for "Jake Gough Family Assistant", so carrier reviewers read it.
+This repo holds a small GitHub Pages (Jekyll) site, served from `docs/`. It supports a Twilio A2P 10DLC Sole Proprietor campaign registration for "Gough Family Assistant", so carrier reviewers read it.
 
 ## Rules
 

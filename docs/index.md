@@ -1,11 +1,11 @@
 ---
-title: Jake Gough Family Assistant
+title: Gough Family Assistant
 permalink: /
 ---
 
-# Jake Gough Family Assistant
+# Gough Family Assistant
 
-Jake Gough Family Assistant is a personal, non-commercial text message (SMS) service. It is run by Jake Gough, a sole proprietor in Utah.
+Gough Family Assistant is a personal, non-commercial text message (SMS) service. It is run by Jake Gough, a sole proprietor in Utah.
 
 The service sends text messages only to members of Jake's own household: his spouse and children. It is not offered to the public, and it is not used for marketing or promotion.
 

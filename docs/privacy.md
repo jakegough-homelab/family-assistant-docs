@@ -7,7 +7,7 @@ permalink: /privacy
 
 Effective date: 2026-11-28
 
-Jake Gough Family Assistant is a personal, non-commercial SMS service run by Jake Gough, a sole proprietor in Taylorsville, Utah. It sends messages only to Jake's household members (his spouse and children).
+Gough Family Assistant is a personal, non-commercial SMS service run by Jake Gough, a sole proprietor in Taylorsville, Utah. It sends messages only to Jake's household members (his spouse and children).
 
 ## What we collect
 
